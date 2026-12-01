@@ -155,3 +155,17 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# BackToYou additions
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+venv/
+.expo/
+dist/
+build/
+*.log
+firebase-adminsdk*.json
+serviceAccountKey.json
